@@ -1,0 +1,2 @@
+This is the first AICT LAB based on the quick tutorial of GitHub 
+today we will just discuss basics about GitHub
